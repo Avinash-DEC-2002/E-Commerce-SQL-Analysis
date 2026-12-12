@@ -13,6 +13,12 @@ This project focuses on designing and managing an E-Commerce relational database
 
 ## 🗄️ Database Structure
 
+## 🏗️ Entity Relationship Diagram (ERD)
+
+The following diagram represents the database structure and relationships between the six tables.
+
+![E-Commerce Database ER Diagram](ecommerce_erd.png)
+
 The database consists of six relational tables:
 
 1. **Customers** – Stores customer information.
