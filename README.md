@@ -52,10 +52,10 @@ The database consists of six relational tables:
 
 ## 📂 Project Files
 
-- `ecommerce_database.sql` – Database creation, table definitions, constraints, and sample data.
-- `sql_queries.sql` – SQL practice queries.
-- `ecommerce_erd.mwb` – MySQL Workbench EER model.
-- `ecommerce_erd.png` – Database relationship diagram.
+- 📄 [Database SQL File](./ecommerce_database.sql)
+- 📄 [SQL Queries File](./sql_queries.sql)
+- 🗂️ [EER Diagram Model](./ecommerce_erd.mwb)
+- 🖼️ [EER Diagram Image](./ecommerce_erd.png)
 
 ## ⚙️ How to Run
 
