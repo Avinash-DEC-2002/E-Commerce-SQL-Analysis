@@ -56,6 +56,7 @@ The database consists of six relational tables:
 - 📄 [SQL Queries File](./sql_queries.sql)
 - 🗂️ [EER Diagram Model](./ecommerce_erd.mwb)
 - 🖼️ [EER Diagram Image](./ecommerce_erd.png)
+- 📊 [Business Analysis SQL](./business_analysis.sql) – Business-focused queries for sales, customers, products, payments, and reviews.
 
 ## ⚙️ How to Run
 
